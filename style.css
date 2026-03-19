@@ -1,0 +1,97 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: #f5f9fc;
+    position: relative;
+}
+header{
+    background: linear-gradient(270deg, #00b4db, #0083b0, #4facfe);
+    color: white;
+    padding:  40px 20px;
+    text-align: center;
+    background-size: 600% 600%;
+    animation: onda 10s ease infinite;
+}
+
+@keyframes onda{
+    0%{background-position: 0% 50% ;}
+    50%{background-position: 100% 50% ;}
+    100%{background-position: 0% 50% ;}
+}
+
+main{
+    flex: 1;
+    padding: 20px;
+}
+.produtos{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.card{
+    width: 200px;
+    background-color: white;
+    border-radius: 15px;
+    padding: 10px;
+    text-align: center;
+    box-shadow: 0 0  10px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+    position: relative;
+    z-index: 1;
+}
+card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card img{
+    width: 100%;
+    border-radius: 8px;
+}
+.card h2{
+    margin: 10px 0;
+}
+.card p{
+    font-size: 14px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+.preço{
+    display: block;
+    margin: 10px 0 ;
+    font-weight: bold;
+    color: green;
+}
+.card button{
+    background:linear-gradient(135deg,#00b4db, #0083b0);
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.card button:hover{
+    transform: scale(1.05);
+}
+footer{
+    background: hsl(197, 86%, 37%);
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+header h1{
+    animation: flutuar 3s ease-in-out infinite;
+}
+
+@keyframes flutuar{
+    0%{transform: translateY(0px);}
+    50%{transform: translateY(-6px);}
+    100%{transform: translateY(0px);}
+}
+
